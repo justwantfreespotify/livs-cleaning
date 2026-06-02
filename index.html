@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liv's Cleaning | Professional Cleaning Services</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8fafc;
+    color:#1e293b;
+}
+
+header{
+    background:linear-gradient(135deg,#4f46e5,#6366f1);
+    color:white;
+    padding:20px 8%;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:1.8rem;
+    font-weight:700;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.1rem;
+    max-width:700px;
+    margin:auto;
+    opacity:.95;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    background:white;
+    color:#4f46e5;
+    padding:14px 28px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+section{
+    padding:70px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:2.3rem;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.booking-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.calendar-box,
+.form-box{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.calendar{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.calendar th,
+.calendar td{
+    border:1px solid #e2e8f0;
+    padding:15px;
+    text-align:center;
+}
+
+.calendar td:hover{
+    background:#eef2ff;
+    cursor:pointer;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input,
+select,
+textarea{
+    padding:12px;
+    border:1px solid #cbd5e1;
+    border-radius:8px;
+}
+
+button{
+    padding:14px;
+    background:#4f46e5;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#4338ca;
+}
+
+.apply-section{
+    background:white;
+    border-radius:15px;
+    padding:40px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+footer{
+    background:#1e293b;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+@media(max-width:900px){
+
+.booking-container{
+    grid-template-columns:1fr;
+}
+
+.hero h1{
+    font-size:2.2rem;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+
+<nav>
+<div class="logo">Liv's Cleaning</div>
+</nav>
+
+<div class="hero">
+<h1>Professional Cleaning Made Easy</h1>
+<p>
+Book trusted cleaning services for your home, apartment, or Airbnb in just a few clicks.
+</p>
+<a href="#book" class="btn">Book a Cleaning</a>
+</div>
+
+</header>
+
+<section>
+
+<div class="section-title">
+<h2>Our Services</h2>
+</div>
+
+<div class="services">
+
+<div class="card">
+<h3>🏠 House Cleaning</h3>
+<p>Routine and deep cleaning services to keep your home spotless.</p>
+</div>
+
+<div class="card">
+<h3>🏢 Apartment Cleaning</h3>
+<p>Flexible cleaning solutions for apartments of all sizes.</p>
+</div>
+
+<div class="card">
+<h3>🛏 Airbnb Turnovers</h3>
+<p>Fast and reliable guest-ready cleaning between stays.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="book">
+
+<div class="section-title">
+<h2>Book Your Cleaning</h2>
+</div>
+
+<div class="booking-container">
+
+<div class="calendar-box">
+
+<h3 style="margin-bottom:20px;">Available Dates</h3>
+
+<table class="calendar">
+
+<tr>
+<th>Sun</th>
+<th>Mon</th>
+<th>Tue</th>
+<th>Wed</th>
+<th>Thu</th>
+<th>Fri</th>
+<th>Sat</th>
+</tr>
+
+<tr>
+<td></td>
+<td></td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td>7</td>
+<td>8</td>
+<td>9</td>
+<td>10</td>
+<td>11</td>
+<td>12</td>
+</tr>
+
+<tr>
+<td>13</td>
+<td>14</td>
+<td>15</td>
+<td>16</td>
+<td>17</td>
+<td>18</td>
+<td>19</td>
+</tr>
+
+<tr>
+<td>20</td>
+<td>21</td>
+<td>22</td>
+<td>23</td>
+<td>24</td>
+<td>25</td>
+<td>26</td>
+</tr>
+
+<tr>
+<td>27</td>
+<td>28</td>
+<td>29</td>
+<td>30</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="form-box">
+
+<h3 style="margin-bottom:20px;">Appointment Request</h3>
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<select required>
+<option>Select Service</option>
+<option>House Cleaning</option>
+<option>Apartment Cleaning</option>
+<option>Airbnb Turnover</option>
+</select>
+
+<input type="date" required>
+
+<select>
+<option>Preferred Time</option>
+<option>8:00 AM</option>
+<option>10:00 AM</option>
+<option>12:00 PM</option>
+<option>2:00 PM</option>
+<option>4:00 PM</option>
+</select>
+
+<textarea rows="4" placeholder="Additional Notes"></textarea>
+
+<button type="submit">Request Appointment</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="section-title">
+<h2>Join Our Team</h2>
+</div>
+
+<div class="apply-section">
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<input type="text" placeholder="City / Area Served">
+
+<textarea rows="5" placeholder="Tell us about your cleaning experience"></textarea>
+
+<button type="submit">Apply as a Cleaner</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Liv's Cleaning. Professional Cleaning Services.</p>
+</footer>
+
+</body>
+</html>
